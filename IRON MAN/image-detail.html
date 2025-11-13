@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IRON MAN - Image Detail</title>
+  <link rel="stylesheet" href="image-detail-style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1><b>IRON MAN SUIT DETAILS</b></h1>
+    </div>
+    
+    <div class="image-container">
+      <img src="img1.jpg" alt="Iron Man Suit" class="detail-img" id="detailImage">
+    </div>
+    
+    <div class="description">
+      <h2>Mark 85 - The Ultimate Armor</h2>
+      <p>The Mark 85 (Mark LXXXV) is Tony Stark's eighty-fifth Iron Man suit and was the most advanced and powerful armor created by Stark. It was used during the final battle against Thanos.</p>
+      <p>This suit features nanotechnology that allows it to materialize around Stark's body instantly. The armor is equipped with repulsors, unibeam, and can house the Infinity Stones.</p>
+      <p>The Mark 85 represents the pinnacle of Stark's engineering prowess and serves as his final armor in his heroic journey.</p>
+    </div>
+    
+    <div class="navigation">
+      <button onclick="goBack()">Back to Gallery</button>
+      <button onclick="goHome()">Home</button>
+    </div>
+  </div>
+
+  <script>
+    function goBack() {
+      window.location.href = 'page2.html';
+    }
+    
+    function goHome() {
+      window.location.href = 'index.html';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRON MAN</title>
+  <link rel="stylesheet" href="style.css"> <!-- link if separate -->
+  
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#d4af37">
+</head>
+<body>
+  <div class="container">
+    <div class="top-content">
+      <h1><b>Welcome TONY STARK</b></h1>
+      <p style="color: rgb(165, 139, 5);" style="border: yellow;"><b>JARVIS is here to assist you</b></p>
+    </div>
+    <div class="bottom-content">
+      <button onclick="goToPage2()">Start</button>
+      <button onclick="logout()" style="background-color: #dc3545; margin-left: 10px;">Logout</button>
+    </div>
+  </div>
+
+  <script>
+    // Check if user is logged in
+    if (localStorage.getItem('isLoggedIn') !== 'true') {
+      window.location.href = 'login.html';
+    }
+    
+    function goToPage2() {
+      window.location.href = 'page2.html';
+    }
+    
+    function logout() {
+      localStorage.removeItem('isLoggedIn');
+      localStorage.removeItem('userEmail');
+      window.location.href = 'login.html';
+    }
+    
+    // Display user email if logged in
+    window.onload = function() {
+      const userEmail = localStorage.getItem('userEmail');
+      if (userEmail) {
+        const welcomeText = document.querySelector('h1 b');
+        welcomeText.textContent = `Welcome ${userEmail.split('@')[0].toUpperCase()}`;
+      }
+    }
+  </script>
+</body>
+

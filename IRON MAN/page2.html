@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IRON MAN - SUTES</title>
+  <link rel="stylesheet" href="page2-style.css">
+  
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#d4af37">
+</head>
+<body>
+  <div class="container">
+    <div class="top-content">
+      <h1><b>IRON MAN - SUTES</b></h1>
+      <p style="color: rgb(165, 139, 5);"><b>Journey Through the Stars</b></p>
+    </div>
+    
+<div class="image-gallery">
+      <img src="img1.jpg" alt="Iron Man Suit 1" class="gallery-img" onclick="openImageDetail()" style="cursor: pointer;">
+      <img src="img2.jpg" alt="Iron Man Suit 2" class="gallery-img" onclick="openImageDetail2()" style="cursor: pointer;">
+      <img src="img3.jpg" alt="Iron Man Suit 3" class="gallery-img" onclick="openImageDetail3()" style="cursor: pointer;">
+      <img src="img4.jpg" alt="Iron Man Suit 4" class="gallery-img" onclick="openImageDetail4()" style="cursor: pointer;">
+      <img src="img5.jpg" alt="Iron Man Suit 5" class="gallery-img" onclick="openImageDetail5()" style="cursor: pointer;">
+      <img src="img6.jpg" alt="Iron Man Suit 6" class="gallery-img" onclick="openImageDetail6()" style="cursor: pointer;">
+    </div>
+    
+    <div class="bottom-content">
+      <button onclick="goBack()">Back to Home</button>
+      <button>Next Page</button>
+    </div>
+  </div>
+
+  <script>
+    // Check if user is logged in
+    if (localStorage.getItem('isLoggedIn') !== 'true') {
+      window.location.href = 'login.html';
+    }
+    
+    function goBack() {
+      window.location.href = 'index.html';
+    }
+    
+    function openImageDetail() {
+      window.location.href = 'image-detail.html';
+    }
+    
+    function openImageDetail2() {
+      window.location.href = 'image-detail2.html';
+    }
+    
+    function openImageDetail3() {
+      window.location.href = 'image-detail3.html';
+    }
+    
+    function openImageDetail4() {
+      window.location.href = 'image-detail4.html';
+    }
+    
+    function openImageDetail5() {
+      window.location.href = 'image-detail5.html';
+    }
+    
+    function openImageDetail6() {
+      window.location.href = 'image-detail6.html';
+    }
+  </script>
+</body>
+</html>
